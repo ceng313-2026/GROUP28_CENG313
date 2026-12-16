@@ -1,0 +1,7 @@
+Model / Deney,Log Loss,Accuracy (%),Macro-F1,Log Loss Kazancı
+Baseline (Ödev 1 - Dummy prior),1.0976,34.8,0.1721,0.0
+Deney 1: Uzunluk (18 özellik) + LightGBM + TTA,1.0529,44.86,0.4422,0.0447
+Deney 2: 53 Özellik + A/B Swap + LightGBM + TTA,1.0339,46.4,0.456,0.0637
+Deney 3: 53 Özellik + A/B Swap + CatBoost + TTA,1.0327,46.75,0.4597,0.0649
+Deney 4: Fine-Tuned RoBERTa-base + Head/Tail + TTA,1.0768,41.18,0.412,0.0208
+Önerilen Çözüm (Final Weighted Ensemble),1.031,47.17,0.464,0.0666
